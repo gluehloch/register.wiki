@@ -6,7 +6,11 @@ mvn clean install \
 ```
 ### Check install
 
+### Misc
+
+Eine Kommandozeile (Bash) im Docker-Container öffnen:
 ```
+docker container exec -it register bash
 ```
 
 
