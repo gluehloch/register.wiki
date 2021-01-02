@@ -1,6 +1,6 @@
 ### Configuration
 
-There are 3 possible candidates for a configuration file:
+There are 3 possible candidates for a configuration file places:
 
 * `${AWTOOLS_CONFDIR}/register/register.properties` The global configuration directory. `AWTOOLS_CONFDIR` is a defined environment variable.
   In production you find references here: `/etc/systemd/system/tomcat.service` as a defined env variable `/opt/conf`.
